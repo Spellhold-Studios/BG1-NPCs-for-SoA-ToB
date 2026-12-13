@@ -1,4 +1,5 @@
-COPY ~%MOD_FOLDER%/Items/7XGRUND.itm~ ~override~
+// BG2EE can interpret digit-prefixed item resrefs as gold amounts.
+COPY ~%MOD_FOLDER%/Items/NWGRUND.itm~ ~override~
   SAY NAME1 @3000
   SAY NAME2 @3001
   SAY UNIDENTIFIED_DESC @3002

@@ -37,9 +37,9 @@ END
 IF ~~ THEN BEGIN GrundbloodDrink
   SAY @13 = @14
   %grundblood_finish%
-  IF ~PartyHasItemIdentified("7XGRUND") Global("7XGrundblood", "GLOBAL", 1)~ THEN DO ~
+  IF ~PartyHasItemIdentified("NWGRUND") Global("7XGrundblood", "GLOBAL", 1)~ THEN DO ~
     CreateCreatureObjectOffScreen("7XITMDES", Player1, 0, 0, 0)
-    ActionOverride("7XITMDES", TakePartyItem("7XGRUND"))
+    ActionOverride("7XITMDES", TakePartyItem("NWGRUND"))
     ActionOverride("7XITMDES", DestroySelf())
     ApplySpellRES("7XGRUND", Myself)
     SetGlobal("7XGrundblood", "GLOBAL", 2)

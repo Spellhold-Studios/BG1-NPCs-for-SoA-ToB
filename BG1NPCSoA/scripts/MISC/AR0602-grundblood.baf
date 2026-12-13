@@ -4,7 +4,7 @@ IF
   !Dead("DuegarClanChief")
 THEN
   RESPONSE #100
-    ActionOverride("DuegarClanChief", CreateItem("7XGRUND", 0, 0, 0))
+    ActionOverride("DuegarClanChief", CreateItem("NWGRUND", 0, 0, 0))
     SetGlobal("7XGrundbloodPlaced", "AR0602", 1)
     Continue()
 END
