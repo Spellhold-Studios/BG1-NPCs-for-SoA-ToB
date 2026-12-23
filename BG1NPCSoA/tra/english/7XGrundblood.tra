@@ -1,0 +1,24 @@
+@1 = ~Take a look at what I found in Irenicus's dungeon. There are dwarven runes carved into the flask.~
+@2 = ~Whoa there, <CHARNAME>! Hand it over for a closer look, eh? Much obliged! *Kagain narrows his eyes, squinting hard at the runes etched upon the stout flask.*~
+@3 = ~This is Grundblood—an elixir o' the ancient clans! It grants great might, permanently. Dwarves o' the Prime don't brew the likes o' this anymore; the secret o' its makin' was lost eons ago. We're all just runts compared to them who came before... And a potion like this is worth a bloody mountain o' coin.~
+@4 = ~Is that so? No wonder the duergar were guarding it so closely, then.~
+@5 = ~Nine Hells... I NEED to drink this, groundling!~
+@6 = ~Look at that shimmering crap swirling around in there. Are you even sure it won't kill you? Is it really worth the risk?~
+@7 = ~It sure is. Reckon they mixed some calcite and fire salamander extract in there. Well, it's not the best way to kick the bucket, but it ain't gonna keep me out o' the game.~
+@8 = ~Hold on, Kagain, I need to weigh the odds. Even for a dwarf as tough as you, this stuff could be fatal.~
+@9 = ~Think fast, then. This elixir'll do me a whole lot more good in a fight than a sack o' coins ever will.~
+@10 = ~Not a chance, Kagain. If this potion is worth a small fortune, it's better off lining my purse than burning a hole in your gut. Besides, you might not even survive it.~
+@11 = ~Pah, what a thick-headed fool... This is for me! I'm the one coverin' your hide on the front line, not your coin purse! Ah, whatever—your loot, your call.~
+@12 = ~All right. Take the elixir. Let's put that famous dwarven toughness to the test, then.~
+@13 = ~Now you're talkin'! Still... if this turns out to be a trap o' some smilin' imp, ya'd better remember to raise me from the dead, got it?~
+@14 = ~Moradin All-Father, Forger of our kind... uh... how's the rest o' it go? Forgive me for not prayin' to ya in fifty-odd years—business, ya know how it is. Don't let this fiery rot do me in, and I owe ya two hundred gold at your temple. Well, a hundred for sure! And... I remember the words o' the ancestors. Never have I forgotten 'em... *Before draining the vial, the dwarf mutters a prayer in a strange tongue.* Yeh-heh-VEH gish-MEE tak-KEEF veh-kha-SEEN... kef-NAH khah-YAH!~
+@15 = ~You alright, Kagain? You don't look so good.~
+@16 = ~Hell if I know, hold on. *The dwarf freezes for a while, listening intently to himself.* Hrr! Not bad. Damn me, not bad at all! Feels like I just shook off a hundred years!~
+
+// Follow-up after @8 or @10
+@17 = ~Well, then! What are we doin' about Grundblood, <CHARNAME>? I'll hound ya to the grave till ya hand it over, mark my words.~
+
+@18 = ~Spit it out. What d'ya need?~
+@19 = ~I'm still thinking about that dwarven potion—Grundblood.~
+@20 = ~Never mind.~
+@21 = ~*Kagain downs the flask in a single gulp. His face flushes crimson at once; he staggers, yet manages to stay on his feet.*~

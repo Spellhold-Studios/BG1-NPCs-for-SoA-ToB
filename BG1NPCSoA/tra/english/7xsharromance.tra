@@ -11,7 +11,7 @@
 // SoA - dialogue before the romance if Shar-Teel is injured
 @835 = ~Oh, damn! I'm hit!~ [SHRAR]
 @836 = ~Let me see. Hey, it's nothing serious. Just a little scratch.~
-@837 = ~Then get out if you're not going to help! I can do it myself *she clumsily puts a bandage on the wound*... ugh... Hells!~
+@837 = ~Then get out if you're not going to help! I can do it myself. *She clumsily puts a bandage on the wound.* ... ugh... Hells!~
 @838 = ~Do you ignore basic combat tactics as a matter of principle, or have you simply never heard of them? At this rate, we'll waste every single healing potion we have - on you, and you alone.~
 @839 = ~Shut up and heal me!~
 @840 = ~*You apply a bandage with healing ointment to her wound as best you can* Quiet, tigress, don't move. Okay... done. Now, what's the magic word?~
@@ -23,7 +23,7 @@
 @846 = ~*You have an indifferent look on your face as you bandage her wound.* Next time I might not be around to protect you. You should learn to do it yourself.~
 @847 = ~Now back off.~
 @848 = ~You're barely hurt, you wimp. Come back to the line.~
-@849 = ~Then get lost if you're not going to help! *she clumsily applies a bandage to the wound* Ugh...! Damn it!~
+@849 = ~Then get lost if you're not going to help! *She clumsily applies a bandage to the wound.* Ugh...! Damn it!~
 @850 = ~Have you ever had to help someone? Heal others, I mean. At least without seriously injuring your comrades.~
 @851 = ~Looky here, we have ourselves a right caring bastard! Come on, don't look at me like that. I only did that once. And because I am in a good mood today, I can even tell you why I did it. Back in the Pits, I was sleeping with a fighter called the Bull. You know, the kind of fighter with a lot of muscle and not much brains. He was a stupid and cruel animal.~
 @852 = ~Wait, let me guess, you're going to talk about how strong you are, and how you'll triumphantly end up beating that poor weak male in the end, right?~
@@ -54,8 +54,8 @@
 @877 = ~What, you have nothing to say? You're all the same, you male rabble.~
 @878 = ~Did he obey your order?~
 @879 = ~No. All he cared about was his worthless pals and their damn judgment of him! So I left him.~
-@880 = ~But one day the Bull himself came to me with pleas and apologies. He had a difficult battle ahead of him against a calishite warrior-thief. I advised him to equip a short sword instead of his two-handed hammer - but he didn't listen to me. Instead, he asked me to mangle his ears, but in such a way that none of his friends would know.~
-@881 = ~To mangle his ears? Why, for the Gods' sake?~
+@880 = ~But one day the Bull himself came to me with pleas and apologies. He had a difficult battle ahead of him against a Calishite warrior-thief. I advised him to equip a short sword instead of his two-handed hammer - but he didn't listen to me. Instead, he asked me to crush his ears, but in such a way that none of his friends would know.~
+@881 = ~To crush his ears? Why, for the Gods' sake?~
 @882 = ~To "give" him cauliflower ears for intimidating his opponents, of course. I mangled both of his ears and demanded his usual payment... a foot massage.~
 @883 = ~While he was doing it, I would pull him up by his swollen ears. Ha ha! I still laugh when I think of it. He would moo in pain like a real calf. And then, instead of training, he went out drinking with his lowlife buddies. Bragging about his "imminent" victory over the Calishite.~
 @884 = ~So how'd it end? Did your "help" come in handy?~
@@ -87,7 +87,7 @@
 @21 = ~With a dead one.~
 @22 = ~I would bury my bastard father again! That would be great!~
 @23 = ~We took care of it... ~
-@24 = ~Thanks for that, CHARNAME. I mean it.~
+@24 = ~Thanks for that, <CHARNAME>.~
 @25 = ~With a live one.~
 @26 = ~Then I'd beat Drizzt.~
 @27 = ~Why him?~
@@ -126,7 +126,7 @@
 @58 = ~*You look away quickly*~
 @59 = ~Shar-Teel, don't flirt with me again.~
 @60 = ~What are you looking at, male?~
-@61 = ~I... I think you're absolutely right, my lady bear.~
+@61 = ~I... I think you're absolutely right, my Bearess.~
 @62 = ~Pfft!  Were you even listening, dumbass? Men never think with their minds. *Shar-Teel finally picks up her dagger and steps away from you, unable to hide her sneering satisfaction.*~
 @63 = ~I'm not looking at anything, sorry. *You look away quickly*~
 @64 = ~*She sighs in disappointment and picks up her dagger from the ground.*~
@@ -194,7 +194,7 @@
 @118 = ~And your books are wonderful sleeping pills.~
 @119 = ~*smirk* Live by the sword. Die in misery.~
 @120 = ~You're just a cowardly male who doesn't dare to make a move without a strong female hand. Admit it.~
-@121 = ~Oh, I gladly admit it. If that strong arm belongs to you, my lady bear. *Continuing to speak, you remove the armor from Shar-Teel with quick, fluid movements.*~
+@121 = ~Oh, I gladly admit it. If that strong arm belongs to you, my Bearess. *Continuing to speak, you remove the armor from Shar-Teel with quick, fluid movements.*~
 @122 = ~*Suddenly, she squeezes you with her muscular legs until you can't breathe, then lets you go with a mischievous chuckle. Her sword is carelessly tossed aside, her armor removed - she's at your mercy.*~
 @123 = ~Mm-m. Come to me. *The amazon surrenders to you, and you instantly forget all conversation in the world...*~
 @124 = ~Whatever. Forget it.~
@@ -206,7 +206,7 @@
 @131 = ~And take a closer look at Yoshimo, I don't like him. He's as slippery as a worm. ~
 @132 = ~And take a closer look at Hexxat, I don't like her. You can't trust filthy vampires.~
 @133 = ~*You describe the Giant's Last Crusade to Shar-Teel as vividly as you can, until she starts nodding off.*~
-@134 = ~Now tell me a story *dreamy* I like dragons.~
+@134 = ~Now tell me a story about dragons. *dreamily* I like them.~
 @135 = ~But I've already told you everything I know about dragons. What shall I tell you now?~
 @136 = ~Yesterday you started the story of The Last Stand of the Giants. Come on, finish it now or I won't sleep.~
 @137 = ~*Shar-Teel sleeps. And, what is quite unusual for her, she smiles in her sleep. Soon the night covers her and everything around her with its dark blanket.*~
@@ -276,7 +276,7 @@
 @202 = ~How about some wine, milady?~
 @203 = ~I'm not a lady, as you well know. But why not.~
 @204 = ~*You decide to cut ties with Shar-Teel before it becomes a big problem.* Yeah, I wanted to talk. I think things between us have crossed a dangerous line. Let's just stay friends.~
-@205 = ~*Shar-Teel looks surprised, but holds back her emotions* Damn..! 'Tis sad. But... as you wish.~
+@205 = ~*Shar-Teel looks surprised, but holds back her emotions.* Damn...! It's sad. But... as you wish. I should've known better than to let a male get close.~
 @206 = ~*You pour her a love potion: the "Passionate Maiden," a tart-tasting red wine, the strongest on Faerun, bought in advance from a priestess of the goddess Sune.*~
 @207 = ~Not a bad wine. You know my taste. So, what did you want?~
 @208 = ~You know what I want. Isn't that why you took a bath for two whole hours?~
@@ -311,15 +311,15 @@
 @237 = ~Right on, partner! *Shar-Teel jokingly punches you in the side* Not a day will pass without you coming back for more.~
 @238 = ~While you were sleeping, I was thinking.~
 @239 = ~About what?~
-@240 = ~I thought you've become a bloody lord or duke, whatever like that. And then you married some rich, full-blooded aristocratic bitch who would give you heirs year after year.~
+@240 = ~I thought you'd become a bloody lord or duke, or something like that. And then you'd marry some rich, full-blooded aristocratic bitch who would give you heirs... year after year.~
 @241 = ~This option was possible.~
 @242 = ~Maybe one day. But now I would like to see this adventure through to the end. ~
 @243 = ~No, it's not for me.  I like adventure too much.~
 @244 = ~Also, I remembered Belkunya, the familiar gnoll from the Fighting Pits. Between fights, we sometimes talked about men. She told me that her greatest regret was that her Gar-Ragh would never return. She said the world had died when he was gone.~
 @245 = ~Did the gnoll leave her?~
 @246 = ~Did the gnoll die?~
-@247 = ~No. They lived a friendly, good life together. Or so Belkunya lied, it doesn't matter. He died in battle right before her eyes. A few years before Pits.~
-@248 = ~Yes. They lived a friendly, good life together. Or so Belkunya lied, it doesn't matter. He died in battle right before her eyes. A few years before Pits.~
+@247 = ~No. They lived a friendly, good life together. Or so Belkunya lied, it doesn't matter. He died in battle right before her eyes. A few years before the Pits.~
+@248 = ~Yes. They lived a friendly, good life together. Or so Belkunya lied, it doesn't matter. He died in battle right before her eyes. A few years before the Pits.~
 @249 = ~And what happened next?~
 @250 = ~I mocked Belkunya then, for her story. I regret it now, the Gods know. And two fights later she was cut down. But I think she really died when she lost her male.~
 @251 = ~Sad story. Such love is almost never found among gnolls.~
@@ -327,9 +327,9 @@
 @253 = ~I thought female gnolls were taller and stronger than male gnolls...~
 @254 = ~That Gar-Ragh did whatever he wanted with her. The fact that he was a head shorter didn't even bother him. He kept her on a short leash; she could only say "yes, sir" or "no, sir" to him. I still remember her stories sometimes... And now I can understand why you wanted me to punish you.~
 @255 = ~Wait. Are you saying that you, um... you want the same thing?~
-@256 = ~Exactly. You and I are similar in our desires. So next time it's mine. I want you to try the whip on me. And I want you to put a collar on me.~
+@256 = ~Exactly. You and I are similar in our desires. So next time it's my turn. I want you to try the whip on me. And I want you to put a collar on me.~
 @257 = ~I see. I...~
-@258 = ~*Shar-Teel stands up, with the heavy-handed grace of a warrioress.* Don't say anything. I know that men can't keep their mouths shut, and that everyone already knows we're sleeping together.~
+@258 = ~*Shar-Teel stands up, with the heavy grace of a warrioress.* Sh-sh-sh! Don't say anything. I know that men can't keep their mouths shut, and that everyone already knows we're sleeping together.~
 @259 = ~But no one should find out about our games - it could hurt you in the future.~
 @260 = ~One more thing, lover boy. You belong to me now. And you only sleep with me. I want all your affairs on the side to be over. Immediately.~
 @261 = ~So mote it be. I want to see you collared as my obedient... servant. ~
@@ -367,7 +367,7 @@
 @291 = ~Shar-Teel, let's stop this. I feel so stupid.~
 @292 = ~As you wish. Let's go to bed then.~
 @293 = ~*Your fearless companion begins to moan softly; her eyes mist up and her breathing quickens* Yes! Yes... Master!~
-@294 = ~*With a fluid motion, she drops to one knee, drawing her sword from its scabbard and holding it upright before her. She looks up at you, her expression serious and determined.* By the blood of my women ancestors an' the honour of mine, I, Shar-Teel, hereby pledge myself to you, ...as your faithful slave. May the Goddess of Darkness witness my oath. I'm yours to command, Master.~
+@294 = ~*With a fluid motion, she drops to one knee, drawing her sword from its scabbard and holding it upright before her. She looks up at you, her expression serious and determined.* By the blood of my women ancestors an' the honour of mine, I, Shar-Teel, hereby pledge myself to you, <CHARNAME>, as your faithful slave. May the Goddess of Darkness witness my oath. I'm yours to command, Master.~
 @295 = ~*You put a collar on Shar-Teel and attach a leash to it. Perhaps, at this very moment, one of the most secret and deeply hidden desires in all of Toril, if not on all the Planes in general, has been fulfilled.*~
 @296 = ~*Your girlfriend stands before you completely defenceless, completely at your mercy. Her eyes are now closed, her left hand caresses her breasts and her right hand reaches for...*~
 @297 = ~No-no-no. Pleasure has to be earned. How did you behave today?~
@@ -381,7 +381,7 @@
 @305 = ~More! More!!! Say you'll take all my property!~
 @306 = ~What? *You're trying to figure out what kind of property Shar-Teel, who has never owned anything but weapons and armour, might have*~
 @307 = ~What property? You have nothing but clothes and weapons. Fine, I'll take them!~
-@308 = ~*Shar-Teel starts shuddering in her body*~
+@308 = ~*Shar-Teel begins to shudder.*~
 @309 = ~That's enough for today.~
 @310 = ~No! No, please Master, a little more!~
 @311 = ~I said enough. The less pleasure you get, the better. It'll make you more obedient.~
@@ -404,10 +404,10 @@
 @326 = ~I know I'll fall if I let my guard down.~
 @327 = ~That moment isn't as far away as you think.~
 @328 = ~So you do admit that you can show weakness?~
-@329 = ~I see you've been given a good talking head in Candlekeep, but I'm used to relying on the sword, not words. If I die fighting, so be it. I'm not afraid to die!~
+@329 = ~Seems those old geezers in Candlekeep taught you to talk folks to death... Well, I'm too thick-headed to argue with you. Steel is all I bloody know. If I die fighting, so be it.~
 @330 = ~Okay, never mind.~
-@331 = ~Do you know the concept of the "destructive instinct of aggression"?~
-@332 = ~Concept of what? What the heck is that? Did you make those words up yourself?~
+@331 = ~Do you know the concept of the "destructive aggressive instinct"?~
+@332 = ~What the hell is that? Did you just make those words up?~
 @333 = ~Okay, forget it.~
 @334 = ~*Shar-Teel steps aside and seems to be thinking about something*~
 
@@ -486,7 +486,7 @@
 @401 = ~I don't have time for this. Get into formation.~
 @402 = ~Hmph.~
 @403 = ~Okay, let's come up with a name for the party.~
-@404 = ~*Amazon begins to lazily think of a name* I came up with.... "Seekers of Nothing"! Or here's another one: The Badly Male-Managed Man Crowd. What do you think?~
+@404 = ~*The amazon begins lazily pondering a name.* I've got... nothing. Oh, no, wait, here's one: "The Seekers of Nothing"! Or how about this: "The Male-Managed Miserable Muddle"? What do you think?~
 @405 = ~When you're done talking rubbish, come and see me. I'll see what I can do to help you.~
 
 // PC - Shar-Teel (if the PC is injured)
@@ -540,14 +540,14 @@
 @457 = ~You bring us nothing but trouble. Get out!~
 @458 = ~Too many questions! *The warrioress turns her back on you, trying to escape.* You're...~
 @459 = ~*Shar-Teel silently grabs her sword from the ground and disappears into the darkness.*~
-@460 = ~*...letting her go away. In the end, you are dead tired of fighting this woman's stubborn.*~
+@460 = ~*...letting her go away. In the end, you are dead tired of fighting this woman's stubbornness.*~
 @461 = ~*...catching her by the arm.* So now you're running away? Don't you have the courage to listen to the truth?~
 @462 = ~*Shar-Teel shakes off your hand with a stony face and walks away. You have a feeling she won't be coming back.*~
 @463 = ~*You expect an outburst of rage in response, but the warrioress just frowns, silent. All of her bravado, swagger, and anger seem to have left her at once. There she is, soaking wet in the rain, hushed and totally unlike herself.*~
 @464 = ~How many years have you been a mercenary?~
 @465 = ~I don't remember anymore... Why are you saying all this to me? Everything was going so well, and now... ~
 @466 = ~Because this conversation is long overdue.~
-@467 = ~You don't understand nothing! I feel like you're robbing me! I just can't... to be disarmed. I don't know how to do anything else but slash...~
+@467 = ~You don't understand a damn thing! Feels like you're stripping me bare! Put down my blade? Just like that? Fighting's all I've ever had...~
 @468 = ~What good would I be... if...~
 @469 = ~*You press her palm to your chest; your heart is beating hard like in a hard fight* You are the best fighter I know. And you're right: the steel bound us together and all was great. But all wars in the Realms come to an end at some point.~
 @470 = ~*She listens to you intently*~
@@ -605,7 +605,7 @@
 @520 = ~I love you too. That's it, now I've said it.~
 @521 = ~Me too.~
 @522 = ~I knew you would come back.~
-@523 = ~It was in the Mutamin's Garden. That's where you challenged me to a fight.~
+@523 = ~It was in Mutamin's Garden. That's where you challenged me to a fight.~
 @524 = ~Do you really want us to be together? Say it again.~
 @525 = ~I don't need anybody but you.~
 @526 = ~I want to be wiv you too. To stand beside you, side by side in battle. I never thought I'd say this, but... I agree.~
@@ -664,11 +664,11 @@
 // PC - Shar-Teel (romance talk 13)
 @575 = ~We're alone at last. But I'll have to depart soon. There is work for me that needs to be done.~ [SHRAR]
 @576 = ~What kind of work?~
-@577 = ~Actually, I'm not allowed to talk about the mission, but since you're my superior now... The Sharran have hired me to guard their cargo.~
+@577 = ~Actually, I'm not allowed to talk about the mission, but since you're my superior now... The Sharrans have hired me to guard their cargo.~
 @578 = ~Incense, ambergris and Sembian silk will be transported by sea to the High Priestess of Murann. From there, we'll go to Velen and sell what's left. ~
 @579 = ~To the Land of Intrigue?~
 @580 = ~To the Land of Intrigue? I've heard that Selune's influence is strong in Murann.~
-@581 = ~As usual, you know everything, smart-ass~
+@581 = ~One, two, three—he knows everything, you see! Is there anything in the world you DON'T know, smart-arse? Though you're right, as usual.~
 @582 = ~It's like this luxury will be used to bribe our rivals, but I don't believe it. It's more likely that the High Priestess of Shar in Murann will take it all for herself. *Her face twists with displeasure* A priestess of Shar shouldn't live like that.~
 @583 = ~Why does the Church of Shar need this delivery? They are not simple traders.~
 @584 = ~Tell me more about your mission.~
@@ -682,7 +682,7 @@
 @592 = ~I'm against it. You're more needed here. Let the Shar priests look for someone else.~
 @593 = ~How long will you be away?~
 @594 = ~I don't want to leave either. But when I finish the Sharran mission, they'll be gone for a long time, and that "incident" with Liora can be forgotten. And there is no such thing as too much gold, you know.~
-@595 = ~For a week and a half, maybe two. The Sharran will pay a thousand coins; I'll leave you the advance - there's nowhere to spend it. And I'll get food from the ship's stores; anyway, I lose my appetite when you're not around.~
+@595 = ~For a week and a half, maybe two. The Sharrans will pay a thousand coins; I'll leave you the advance - there's nowhere to spend it. And I'll get food from the ship's stores; anyway, I lose my appetite when you're not around.~
 @596 = ~Please tell me you'll let me go.~
 @597 = ~Well, you can set sail. Except for your ration, everything looks acceptable.~
 @598 = ~Thank you. We need that gold.~
@@ -720,13 +720,13 @@
 @630 = ~Good thing we didn't have to eliminate that threat. We have enough problems as it is.~
 @631 = ~Good. But, still, I don't understand what made her take that step. Was it that madness, as you said...?~
 @632 = ~No one can really tell what's on a madman's mind. Let's not talk about her. That little mutt won't bother us again.~
-@633 = ~Okey. By the way, I have a present for you, my lioness.~
+@633 = ~Fine. By the way, I have a present for you, my lioness.~
 @634 = ~Your present is in your trousers, and I'm going to get it tonight - whether you want it or not. And I KNOW you want it. ~
 @635 = ~But you've piqued my curiosity. What's the gift?~
 @636 = ~Here. The master craftsman who made this collar said it gives good protection against fire. *You give her the collar made from Hellhound leather which you purchased from the craftsman on Waukeen's Promenade.*~
 @637 = ~It says: "Bad Girl". That's so cute! Thank you! ~
 @638 = ~*In a burst of emotion, the amazon kisses you, then immediately frees herself from the armour and tries the collar on.* What do you think?~
-@639 = ~ It looks great on you!~
+@639 = ~It looks great on you!~
 @640 = ~I imagined it on you a little differently, but...~
 @641 = ~I won't be wearing anything today except your gift.  And, since I'm a bad girl, I should be punished. Or you. Take out a coin.~
 @642 = ~*You take a small coin out of your pocket. On one side of it is a helmet, on the other - a cloak. All that remains is to choose one of these images, and then toss the coin and find out which side will be on top*~
@@ -774,7 +774,7 @@
 @684 = ~Since you asked: many of the churchmen of Shar... what did you say? I've heard you use that word—living for pleasure?~
 @685 = ~Hedonists?~
 @686 = ~Exactly. Like hungry mites in the spring. Our clerics are faithless, don't like responsibility, and serve for one benefit only. They're the reason Shar is losing the war to Selune. *Shar-Teel's breathing is cut short as you kiss her toes.* Yeah! That's it!~
-@687 = ~Though Shar is a Great Deity, her might on Faerun is waning. There are not many of us Sharran, and we have no allies except the Church of Talona. Most folk of the Kingdoms have no sympathy for us or our dogma. All they want is to fill their guts and have good lords over them.~
+@687 = ~Though Shar is a Great Deity, her might on Faerun is waning. There are not many of us Sharrans, and we have no allies except the Church of Talona. Most folk of the Kingdoms have no sympathy for us or our dogma. All they want is to fill their guts and have good lords over them.~
 @688 = ~Well, having traded my freedom for a collar myself, what can I say about them?~
 @689 = ~*You go lower and massage Shar-Teel's feet with more force, making her start to moan softly* Tell me, was the collar worth it?~
 @690 = ~Gods, IT WAS worth it! To hell with the church! Come here! I'll show you one Crinti technique...! *She pulls you to her in a confident, commanding motion, and you are entwined in carnal games. The hours fly by, and it is only in the morning that you fall asleep, wrung dry, just as Shar-Teel promised.*~
@@ -792,7 +792,7 @@
 @700 = ~Better than I expected! We almost got boarded, but Delia and I fought back. Delia is my partner, and this was also her first sailing, and her first assignment as a full priestess.~
 @701 = ~Well, there was a hell of a lot of wo'er and waves around. The first two days were the worst because of the seasickness.~
 @702 = ~It's nothing! Then we ran into a pirate tartan, or tarchid, in the fog... Whatever, we almost got blown to smithereens! First, we took two fireballs right in the foremast, the sail burned right off, and then we got hit in the side with something. By the time we were ready to fight, the pirates were gone.~
-@703 = ~The captain chickened out during the battle and huddled under a bench scoffs like a typical male. Delia burned her breasts when she put out the fire, so the captain got no mercy from her. She kicked him into the hold to bail out the wo'er. And she made me first mate.~
+@703 = ~The captain chickened out during the battle and huddled under a bench *scoffs* like a typical male. Delia burned her breasts when she put out the fire, so the captain got no mercy from her. She kicked him into the hold to bail out the wo'er. Oh, and she made me first mate, by the way.~
 @704 = ~Will you introduce us?~
 @705 = ~It looks like it was really interesting there.~
 @706 = ~Absolutely not. Your acquaintanceship with women is a thing of the past.~
@@ -827,7 +827,7 @@
 @731 = ~*You try to pinch her, but she quickly steps aside* Hey! Enough of this childishness! Better check if the sword is sharpened!~ [PIDS3]
 @732 = ~<CHARNAME>, wait until the evening. Better watch your surroundings, otherwise you might not notice the danger!~ [PIDS1]
 @733 = ~Sorry, but I don't want to. My childhood was not the kind you want to remember in the evenings. There wasn't much fun in it, to be honest.~ [PIDS2]
-@734 = ~About how many people fell to my blade. And what if the churchmen were right and there was an afterlife? What if I met everyone I killed there? Would I have to fight them again? Hmm, where did I even get these thoughts..?~ [PIDS3]
+@734 = ~About how many people fell to my blade. And what if the churchmen were right and there was an afterlife? What if I met everyone I killed there? Would I have to fight them again? Hmm, where did I even get these thoughts...?~ [PIDS3]
 @735 = ~I'm no more tense than you are, even though you don't notice it. But when you lead the kind of life we've had, there's no time to relax.~ [PIDS1]
 @736 = ~No. Why would I need it? Drugs make us weak and worthless, and prevent us from holding a sword firmly in our hands.~ [PIDS2]
 @737 = ~You're right, I just asked out of curiosity.~
@@ -858,14 +858,14 @@
 @760 = ~*You inhale the lotus and a little while later, through the narcotic daze, a specific thought begins to enter your mind. The thought that your damn seductive and accessible wife is right next to you.*~
 @761 = ~*The problem, however, is that you are paralyzed: you either need to stand up (which is completely impossible because you now weigh a thousand pounds) or Shar-Teel needs to lie down, preferably right on top of you.*~
 @762 = ~*The amazon understands your predicament and, judging by her lustful grin, is quite willing to help. Her foot comes down on you forcefully and begins to massage you, giving you welcome relief...*~
-@763 = ~*A couple of hours later you come round and wake up your lady*~
+@763 = ~*A couple of hours later you come round and wake up your lady.*~
 @764 = ~I seem to have fallen asleep. How long has it been?~
 @765 = ~I don't know, I fell asleep next to you. Seems like a few hours.~
 @766 = ~That was a great idea about the lotus, well done. And it's a good thing you fell asleep on your side, because I forgot to tell you.~
 @767 = ~What's that about? Ah, that's... I get it.~
 @768 = ~I used to think of wine and lotus as a weakness. Even power potions I tried not to drink unless absolutely necessary. I saw how they made people worthless and dependent.~
 @769 = ~What has changed now?~
-@770 = ~You have come into my life. With you by my side, I will always be weak and dependent. And strong at the same time.~
+@770 = ~You happened to me. With you by my side, I'll always be weak and dependent... and strong at the same time.~
 
 // ToB, dialogue in Saradush
 @771 = ~<CHARNAME>... We need to talk now. *Shar-Teel clears her throat, clearly embarrassed* Remember when you said something about... marriage?~ [SHRAR]
@@ -904,8 +904,8 @@
 @802 = ~I'm so excited, brother! It's a shame Gorion won't be there to see this.~
 @803 = ~Please state your names.~
 @804 = ~<CHARNAME>.~
-@805 = ~Getting married is a momentous step. When a person enters your life, one in whose soul you drown as if in a raging ocean, at the sight of whom your heart catches fire and the ground vanishes from beneath your feet—that is when you know you have been swept away by the power of love.~
-@806 = ~It brings a desire to speak of the most important things, to listen and truly hear each other, and to foster trust and mutual respect.~
+@805 = ~Marriage is the highest and most binding pact two mortals can strike. When two souls agree to share every gain and every loss, to stand as equal partners against the ruin at our gates—that is a bond stronger than gold and sharper than steel.~
+@806 = ~It demands honesty in every dealing, trust when all else fails, and the will to uphold your bargain until the very end.~
 @807 = ~*Sister Fariel looks at the sheet where Shar-Teel wrote the text for the ceremony, which Shar herself would not object to. Frowning, she nevertheless reads what was written.*~
 @808 = ~So, <CHARNAME>, do you vow to embrace your spouse as Shar's darkness shall one day embrace us all? Do you vow to face the lonely, unending void of her despair together, hand in hand?~
 @809 = ~I vow.~
@@ -950,7 +950,7 @@
 @900  = ~You and I finally got here. This didn't come about because of 'consenescence'... oh damn! I mean, not because of consensus. It happened because we said: this we believe, this we will do.~ [SHRAR]
 @901  = ~I don't mind 'consenescence' with you at all, my dear.~
 @902  = ~What do you mean by this?~
-@903  = ~ Someday I will know the meaning of this word, but for now listen to me well: Irenicus is strong. He's not some damn low-rent demigod like you or Sarevok—he's more dangerous, more powerful. Sarevok wanted to declare his power and might to the whole world, but Irenicus hides it. True power doesn't need to be flaunted.~
+@903  = ~Someday I will know the meaning of this word, but for now listen to me well: Irenicus is strong. He's not some damn low-rent demigod like you or Sarevok—he's more dangerous, more powerful. Sarevok wanted to declare his power and might to the whole world, but Irenicus hides it. True power doesn't need to be flaunted.~
 @904  = ~Now listen to me well: Irenicus is strong. He's not a damn half-baked god like you or Sarevok: he's more dangerous, more powerful. Sarevok wanted to declare his power and might to the whole world, but Irenicus hides it. True power doesn't need to be flaunted.~
 @905  = ~That's what they taught me in Candlekeep.~
 @906  = ~Well, those old geezers were right. When we get to Irenicus, I want you to kill him. And don't you dare show any weakness, do you hear me? No deals! Now repeat it!~

@@ -751,18 +751,18 @@ With King Cole and his fiddlers three!~
 @691 = ~Go ahead.~
 @692 = ~Let me buy you a drink first. I know we didn't get along and all...~
 @693 = ~Hmm. I didn't think you'd... Whatever. I think I know what we're gonna talk about.~
-@694 = ~Owner! Wine for me and my... friend!~
+@694 = ~Innkeeper! Wine for me and my... friend!~
 @695 = ~*The amazon lowers her voice* Yeah. Well...~
 @696 = ~Anyway, even if you use your seduction skills rather than direct action, you're pretty good at bossin' men around.~
 @697 = ~Keep going, it's getting interesting.~ 
-@698 = ~You always get the lion's share of male attention. Men do what you say, just like any dogs. You snap your fingers and they jump through the hoop. I...~
+@698 = ~You always get the lion's share of male attention. Men do what you say, just like dogs. You snap your fingers and they jump through the hoop. I...~
 @699 = ~Do you want to learn this art? Am I right?~
-@700 = ~Maybe. Oh, hell, yes! I want to learn your mastery. To... to...~
-@701 = ~*Calishite woman hiding a smile* Well, well, I get it, dearie - to command men with no effort at all, right?~
+@700 = ~Maybe. Oh, hell, yes! I want to learn your tricks. To... to...~
+@701 = ~*The Calishite woman hides a smile.* Well, well, I get it, dearie - to command men with no effort at all, right?~
 @702 = ~Yeah... Exactly. ~
 @703 = ~So let's start with the basics.~
 @704 = ~Tell me!~
-@705 = ~Have you had any experience of love in your life?~
+@705 = ~Have you had any experience in love in your life?~
 @706 = ~I had a minstrel followin' me around with romantic sobs about this and that: nightingales, forget-me-nots. I told him if he didn't leave me alone, I'd burn all his stupid poems. But he didn't back off.~
 @707 = ~*Sighs* I see. That's pretty much how I imagined it. ~
 @708 = ~Okay, let's get down to business. First of all, remember, you can't command if you don't know anything. So, before he opens his mouth, you need to know what he's gonna talk about. Before he pulls out his wallet, you need to know how many coins are in it. And so on.~
@@ -771,9 +771,9 @@ With King Cole and his fiddlers three!~
 @711 = ~Got it! I must watch that useless male.~
 @712 = ~And all the time, darling. Then, what he needs in bed he shall get. If he wants you to do it standin' on your hands, then do it standin' on your hands, no matter what.~
 @713 = ~Indulge his whims? Are you serious? I won't do that.~
-@714 = ~Yes, you will. If you can't give him what he wants, he'll find someone who can. And end of story. But never give him too much.~
+@714 = ~Yes, you will. If you can't give him what he wants, he'll find someone who can. End of story. But never give him too much.~
 @715 = ~How so? I don't understand... do this and then do the opposite!~
-@716 = ~Give up your fortress piece by piece, fort by fort, moat by moat; he must seek your every sign of attention, your every favour. Is that clearer, darling?~
+@716 = ~Give up your fortress piece by piece, fort by fort, moat by moat; he must earn every scrap of your attention, your every favour. Is that clearer, darling?~
 @717 = ~No. I don't like it. A stupid male animal is not worth it.~
 @718 = ~I think you can handle it. He will get bored and cool off quickly if he takes it all at once. Learn to tease his appetite. Keep him hungry, always.~
 @719 = ~I think... I think I know what you mean.~
@@ -784,14 +784,14 @@ With King Cole and his fiddlers three!~
 @722 = ~Let's get behind the others. How are you doing? Or should I say, how is "your" business?~
 @723 = ~Praise Shar, he is a warrior. We always have something to talk about.~
 @724 = ~Damn, it's complicated!~
-@725 = ~It's just gibberish - damn Weaving! for god's sake! I've smashed wizards' brains out, but I didn't think they had so much knowledge in their skulls.~ // Маги
+@725 = ~It's just gibberish - damn Weaving! For Gods' sake! I've smashed wizards' brains out, but I didn't think they had so much knowledge in their skulls.~ // Маги
 @726 = ~All that priestly gibberish, rituals and symbols...! I've killed priests, but I didn't think they knew so much.~ // Жрецы
-@727 = ~All that blah-blah about the Nature... Great Outdoors and balance and trees! Argh!~ // Друиды
-@728 = ~All that crap about pure body, mind and spiritual energy! blah, blah, blah!~ // Монахи
+@727 = ~All that blah-blah about Nature... Great Outdoors and balance and trees! Argh!~ // Друиды
+@728 = ~All that crap about pure body, mind and spiritual energy! Blah, blah, blah!~ // Монахи
 @729 = ~Another tale about those sneaky thieving traps!~ // Воры
 @730 = ~All that bullshit about totems, all over again! Argh!~ // Шаманы
 @731 = ~All that crap about beasts and poachers.~ // Следопыты
-@732 = ~But I liked the story about the emerald wasp. Imagine: this wasp enslaves a cockroach with poison, then lays a larva in it, which, when it hatches, immediately devours it, alive! What a horror!~ // Друиды
+@732 = ~But I liked the story about the emerald wasp. Imagine: this wasp enslaves a cockroach with poison, then lays a larva inside it, which hatches and immediately devours the poor bastard alive! Tiny little bastards, aren't they? Even worse than us!~ // Друиды
 @733 = ~But the story about him smashing the head of the guard commander with his fist wasn't bad. And then he slaughtered the rest of the guards with his bare hands - none of the rats managed to escape!~ // Монах
 @734 = ~But the story about him burning a whole bunch of refugees with lightning was great. Not a rat could escape!~ // Злой жрец, жрец Талоса
 @735 = ~But the story of how he subjugated the Wolf Spirit and used it to kill the sleeping marauders wasn't bad.~ // Шаман
@@ -809,7 +809,7 @@ With King Cole and his fiddlers three!~
 
 // Safana - PC (if Shar-Teel is in an active romance with the player)
 @747 = ~Let's move away from the group so they don't hear us. I want to tell you something.~
-@748 = ~*You send the party forward, out of range of Shar-Teel's sensitive ears, but not out of her jealous eyes*~
+@748 = ~*You send the party forward, out of range of Shar-Teel's sensitive ears, but not out of her jealous eyes.*~
 @749 = ~Well done. You have domesticated Shar-Teel. Who would have thought that was possible?~
 @750 = ~Do you really think so?~
 @751 = ~Our relationship is no concern of yours, Safana. ~
@@ -819,7 +819,7 @@ With King Cole and his fiddlers three!~
 @755 = ~So you can learn to appreciate what you have. For example, your devoted partner. Such a commodity is rare in the Realms.~
 @756 = ~I heard you, Safana.~
 @757 = ~I'll decide for myself what I value and what I don't.~
-@758 = ~Good. Now I'd better get back in line, I doubt our Furious Lady Bear will appreciate how hard I'm working as her personal procuress here.~
+@758 = ~Good. Now I'd better get back in line. I doubt our Furious She-Bear will appreciate how hard I'm working as her personal procuress here.~
 
 // NEW (v.15.1)
 // Ajantis - Skie 2

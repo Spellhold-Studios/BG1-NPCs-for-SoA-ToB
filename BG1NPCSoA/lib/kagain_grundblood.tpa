@@ -1,0 +1,55 @@
+// BG2EE can interpret digit-prefixed item resrefs as gold amounts.
+COPY ~%MOD_FOLDER%/Items/NWGRUND.itm~ ~override~
+  SAY NAME1 @3000
+  SAY NAME2 @3001
+  SAY UNIDENTIFIED_DESC @3002
+  SAY DESC @3003
+
+COPY ~%MOD_FOLDER%/spells/7XGRUND.spl~ ~override~
+  SAY NAME1 @3001
+  SAY NAME2 @3001
+  WRITE_LONG 0x50 0xffffffff
+  WRITE_LONG 0x54 0xffffffff
+
+COPY ~%MOD_FOLDER%/cre/7XITMDES.cre~ ~override~
+
+EXTEND_TOP ~AR0602.bcs~ ~%MOD_FOLDER%/scripts/MISC/AR0602-grundblood.baf~
+
+WITH_TRA ~%MOD_FOLDER%/tra/%LANGUAGE%/7xkaga.tra~ BEGIN
+  OUTER_SET grundblood_first_state = STATE_WHICH_SAYS @3 FROM ~7Xkaga~
+END
+
+WITH_TRA ~%MOD_FOLDER%/tra/%LANGUAGE%/7XGrundblood.tra~ BEGIN
+  ACTION_IF grundblood_first_state >= 0 BEGIN
+    OUTER_SPRINT grundblood_shop_states ~%grundblood_first_state%~
+    WITH_TRA ~%MOD_FOLDER%/tra/%LANGUAGE%/7xkaga.tra~ BEGIN
+      // Two shop menus share @10, so collect every matching state.
+      COPY_EXISTING ~7Xkaga.dlg~ ~override~
+        SET shop_greeting = RESOLVE_STR_REF (@10)
+        SET shop_offer = RESOLVE_STR_REF (@41)
+        SET later_shop_greeting = RESOLVE_STR_REF (@42)
+        READ_LONG 0x08 state_count
+        READ_LONG 0x0c state_table
+        FOR (state = 0; state < state_count; ++state) BEGIN
+          READ_LONG (state_table + state * 0x10) response_text
+          PATCH_IF response_text = shop_greeting OR response_text = shop_offer OR response_text = later_shop_greeting BEGIN
+            SPRINT grundblood_shop_states ~%grundblood_shop_states% %state%~
+          END
+        END
+      BUT_ONLY
+    END
+
+    OUTER_SPRINT grundblood_dialog ~7Xkaga~
+    OUTER_SPRINT grundblood_finish ~~~~~IF ~Global("7Xkaga", "GLOBAL", 0)~ THEN GOTO %grundblood_first_state%
+  IF ~!Global("7Xkaga", "GLOBAL", 0)~ THEN EXIT~~~~~
+    COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/dialogues/Grundblood/7XGrundblood-talk.d~
+                            ~%MOD_FOLDER%/dialogues/Grundblood/7XGrundblood-first.d~
+  END ELSE BEGIN
+    WARN ~Grundblood: could not identify Kagain's first-meeting dialogue state.~
+  END
+
+  OUTER_SPRINT grundblood_dialog ~7XkagaJ~
+  OUTER_SPRINT grundblood_finish ~~~~~IF ~~ THEN EXIT~~~~~
+  COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/dialogues/Grundblood/7XGrundblood-talk.d~
+                          ~%MOD_FOLDER%/dialogues/Grundblood/7XGrundblood-pid.d~
+END

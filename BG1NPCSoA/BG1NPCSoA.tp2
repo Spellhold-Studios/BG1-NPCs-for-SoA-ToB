@@ -8245,6 +8245,7 @@ ACTION_IF NOT FILE_EXISTS_IN_GAME ~7XkagaJ.dlg~ BEGIN
 COMPILE ~BG1NPCSoA/dialogues/7XkagaJ-begin.d~
 END
 
+INCLUDE ~%MOD_FOLDER%/lib/kagain_grundblood.tpa~
 COMPILE ~BG1NPCSoA/dialogues/7XkagaB.d~
 COMPILE ~BG1NPCSoA/dialogues/KAGAIN'S-KORNER/kgsto1.d~ 
 COMPILE ~BG1NPCSoA/dialogues/KAGAIN'S-KORNER/kgsto3.d~ 
@@ -8535,6 +8536,7 @@ ACTION_IF NOT FILE_EXISTS_IN_GAME ~7XkagaJ.dlg~ BEGIN
 COMPILE ~BG1NPCSoA/dialogues/7XkagaJ-begin.d~
 END
 
+INCLUDE ~%MOD_FOLDER%/lib/kagain_grundblood.tpa~
 COMPILE ~BG1NPCSoA/dialogues/7XkagaB.d~
 COMPILE ~BG1NPCSoA/dialogues/KAGAIN'S-KORNER/kgsto1.d~ 
 COMPILE ~BG1NPCSoA/dialogues/KAGAIN'S-KORNER/kgsto3.d~ 

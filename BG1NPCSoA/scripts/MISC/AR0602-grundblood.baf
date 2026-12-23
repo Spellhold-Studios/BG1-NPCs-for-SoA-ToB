@@ -1,0 +1,10 @@
+IF
+  Global("7XGrundbloodPlaced", "AR0602", 0)
+  InMyArea("DuegarClanChief")
+  !Dead("DuegarClanChief")
+THEN
+  RESPONSE #100
+    ActionOverride("DuegarClanChief", CreateItem("NWGRUND", 0, 0, 0))
+    SetGlobal("7XGrundbloodPlaced", "AR0602", 1)
+    Continue()
+END
